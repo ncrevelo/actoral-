@@ -1,0 +1,19 @@
+{
+  "name": "extract-pdf",
+  "version": "1.0.0",
+  "description": "PDF text extraction function for ActorAssist (uses pdf-parse)",
+  "main": "index.js",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "pdf-parse": "^1.1.1",
+    "node-fetch": "^3.4.0"
+  }
+}
